@@ -1,10 +1,10 @@
 {
-    "version": "0.291",
+    "version": "0.292",
     "description": "为ASUS笔记本打造的、Armoury Crate(奥创控制中心)的轻量化替代品",
     "homepage": "https://github.com/seerge/g-helper",
     "license": "MIT",
-    "url": "https://github.com/seerge/g-helper/releases/download/v0.291/GHelper.zip",
-    "hash": "64492aeb6a02d25d4c64f19b8ef28d13aa4ffad65e28e33e703ada568a6f41ef",
+    "url": "https://github.com/seerge/g-helper/releases/download/v0.292/GHelper.zip",
+    "hash": "3f781245675c3b591c399af06ee946f341ff8622d02229f0880410bb37e75ce6",
     "shortcuts": [
         [
             "GHelper.exe",
